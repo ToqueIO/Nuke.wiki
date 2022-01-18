@@ -1,17 +1,18 @@
+Documentation to `Beta 0.1.2`
+
 The node tag manager is a system to help organize your nukescripts by giving you the ability to tag different nodes and then process actions on the nodes.  This can be as simple as selecting or deleting the nodes to triggering custom python code
 
 ![](https://github.com/ToqueIO/wiki/blob/main/nodeTag/images/SearchPage.png?raw=true)
 
 ***
 
-## Main Interface
-
-
-On the main page for the manager you have the ability to search, set, and trigger actions on nodes.  By default when you first open the manager it will have the selection mode set to selected.  This will display all nodes currently selected in the node graph in the Selection List.
+## Selecting Nodes
+When the Selection Mode is set to Selected Items will be shown based on what is currently selected in the node graph.  As you select and deselect items the Selection List will be automatically populated  
 ![](https://github.com/ToqueIO/wiki/blob/main/nodeTag/images/SearchPageAnnotated.png?raw=true)
 
-Alternately you can do a Tag Search
+## Searching Tags
 ![](https://github.com/ToqueIO/wiki/blob/main/nodeTag/images/TagSearch.png?raw=true)  
+To search for tags you will need to change the selection mode to be Tag Search
 The tag search gives you the ability to find nodes based on their tags.  As you type in the search it will give you suggestions based on tags that are already present in the current script.  The tags have 3 different highlights on them,  green if the tag matches the search, red if the tag is in the search but not present on the node and grey/white for tags that don't match the search.  
 
 With the search you have some advanced options when checking for tags
