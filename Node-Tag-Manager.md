@@ -1,4 +1,4 @@
-Documentation to `Beta 0.1.2`
+Documentation to `Beta 0.1.3`
 
 The node tag manager is a system to help organize your nukescripts by giving you the ability to tag different nodes and then process actions on the nodes.  This can be as simple as selecting or deleting the nodes to triggering custom python code
 
@@ -21,7 +21,7 @@ With the search you have some advanced options when checking for tags
 * Case Sensitive: Enable this if you want the tags to need to match the casing you entered
 * Exact Match: Enable this if you want the search to only consider exact matches.  IE:  tes will not match test if this is enabled
 * Match All: All tags must be found on the nodes if it is to be considered a match
-* Use Regex: Use regular expressions for searching tags (Beta not fully functional)
+* Use Regex: Use regular expressions for searching tags
 
 # Actions
 ![](https://github.com/ToqueIO/wiki/blob/main/nodeTag/images/TagSetOptions.png?raw=true)
