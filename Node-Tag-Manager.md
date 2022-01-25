@@ -1,4 +1,4 @@
-Documentation to `Beta 0.1.5`
+Documentation to `Beta 0.1.6`
 
 The node tag manager is a system to help organize your nukescripts by giving you the ability to tag different nodes and then process actions on the nodes.  This can be as simple as selecting or deleting the nodes to triggering custom python code
 
